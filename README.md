@@ -32,14 +32,14 @@ Built for **minecraft shader packs download** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[minshapaclz.wonderchain.fun](https://minshapaclz.kolmods.com/)** |
+| **Direct link** | **[minshapaclz.kolmods.com](https://minshapaclz.kolmods.com/)** |
 | **Full URL** | `https://minshapaclz.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[minshapaclz.wonderchain.fun](https://minshapaclz.kolmods.com/)** in your browser
+1. Open **[minshapaclz.kolmods.com](https://minshapaclz.kolmods.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
